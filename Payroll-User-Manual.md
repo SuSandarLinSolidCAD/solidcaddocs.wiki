@@ -21,7 +21,7 @@ Figure 4 shows adding of Company Setup. We need to add our company information. 
 ![](https://github.com/SuSandarLinSolidCAD/solidcaddocs/blob/main/images/pr_figure4.png)
 Figure 4
 
-03 Designation
+### 03 Designation
 	Figure 5 shows the Designation lists. When we create new employees, we will use these designations.
 
 ![](https://github.com/SuSandarLinSolidCAD/solidcaddocs/blob/main/images/pr_figure5.png)
