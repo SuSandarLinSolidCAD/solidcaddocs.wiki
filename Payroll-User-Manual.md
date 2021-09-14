@@ -1,1 +1,5 @@
-Welcome to the solidcaddocs wiki!
+# Payroll Setup
+	Before using Payroll System, we need to prepare payroll setup data. 
+## 01 Claim Type
+	Figure 1 shows the list of Claim Type. When we add Claim Info, we will use these claim types.
+
