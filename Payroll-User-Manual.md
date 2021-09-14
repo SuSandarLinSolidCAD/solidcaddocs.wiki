@@ -3,5 +3,5 @@
 ## 01 Claim Type
 	Figure 1 shows the list of Claim Type. When we add Claim Info, we will use these claim types.
 
-![https://github.com/SuSandarLinSolidCAD/solidcaddocs/blob/main/SO-1.png](Claim Type)
+![ClaimType](https://raw.githubusercontent.com/SuSandarLinSolidCAD/solidcaddocs/main/SO-1.png)
 
