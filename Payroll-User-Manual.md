@@ -6,3 +6,5 @@
 ![ClaimType](https://raw.githubusercontent.com/SuSandarLinSolidCAD/solidcaddocs/main/SO-1.png)
 Figure 1
 
+Figure 2 shows adding of Claim Type. We need to add Name and Description to create Claim Type.
+
