@@ -1,7 +1,7 @@
-# 1.	Accounting Configuration
+## 1.	Accounting Configuration
 Need to configure before start using the system.
 
-## 1.1	Chart Of Account
+### 1.1	Chart Of Account
 Main Account
 
 ![](https://github.com/SuSandarLinSolidCAD/solidcaddocs/blob/main/acc_figure1.png)
